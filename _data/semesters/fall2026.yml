@@ -117,5 +117,6 @@ talks:
   note: Networks Seminar
   speaker: Eric Cole
   affiliation: Baylor College of Medicine
-  title: ''
+  title: 'Neuronal Representation of Music in the Human Hippocampus'
   abstract: |-
+    Music is comprised of sound organized into patterns, and listening to music involves recognizing patterns in relationships between the sounds we hear. We hypothesized that the hippocampus, a brain region that learns relational structure across different domains and stimulus modalities, would play a key role in representing musical information. We describe our experience at Baylor College of Medicine performing large-scale recording of single neurons from patients with epilepsy, including using 1024-channel Neuropixels probes during acute neurosurgical procedures, while patients listen to podcasts and piano recordings. First, we found that hippocampal neurons significantly encode pitch and preferentially encode relative features of musical pitch, rather than their absolute frequency content. Second, neuronal responses to pitch are polysemantic, exhibit multi-peaked structure, and are tuned to expectation features in musical patterns. Last, we find predominant coding of contextualized surprisal features in music. Together, these results implicate the hippocampus in extracting the learned, higher-order contextualized features that underlie the emotional experience of music listening.
